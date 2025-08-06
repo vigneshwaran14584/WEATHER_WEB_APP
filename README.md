@@ -4,7 +4,7 @@
 
 A sleek and simple Flask-based web application that fetches real-time weather data 🌍 using the OpenWeatherMap API and stores it in a SQLite database 💾.
 
-<img width="1365" height="767" alt="output" src="https://github.com/user-attachments/assets/46d38dfa-974b-4af6-a571-84365c058e5a" />
+![image alt](https://github.com/user-attachments/assets/46d38dfa-974b-4af6-a571-84365c058e5a)
 
 #🚀 Features
 
